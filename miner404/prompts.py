@@ -265,14 +265,6 @@ REWRITE_FOCUS["grid"] = ("\n\nIn this rewrite, spend your effort on item 5: the 
                          "side or underside that is missing, flat or hollow, and keep every part recognizable and in its color "
                          "there. Keep the front views, pose and proportions as they are.")
 
-# round 1's facing check (versions.py, step 1 focus), appended to the 'materials' focus text
-FACING = ("\n\nBefore anything else, check the object's facing against the photo: the side of the object that the photo shows "
-          "must face +Z, toward the judge's front cameras, with the same left-right direction and the object standing on its "
-          "base as it does in reality. If the module faces another way (turned sideways, backwards or at an angle), turn the "
-          "whole object about the Y axis in code until it does; that turn is the one change to the geometry allowed in this "
-          "rewrite, and every part keeps its shape, size and place relative to the others.")
-REWRITE_FOCUS["facing"] = REWRITE_FOCUS["materials"] + FACING
-
 CHECK_SYSTEM = "You inspect a finished 3D reconstruction just before it is judged. Reply with JSON only."
 CHECK_USER = """The first image is the target. The next four images are the finished model close up from the judge's cameras, in this order: 30 degrees left, 30 degrees right, from slightly below, from above.
 
